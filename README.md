@@ -43,3 +43,5 @@ Through this assignment, I learned how clustering algorithms group similar data 
 Files Included
 
 Assignment-03.pdf
+Clustering diagram
+ANN and Backpropagation diagram
